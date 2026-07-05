@@ -1,1 +1,1 @@
-# AIRA-Athena-Intelligence-for-Recursive-Automation
+# AIRA-Athena Intelligence for Recursive Automation
